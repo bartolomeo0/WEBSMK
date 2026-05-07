@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>RPL</title>
+    <link rel="stylesheet" href="CSS/stylejurusan.css" />
+    <style>
+    .btn-kembali {
+      background: #3b82f6;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+  </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- HEADER -->
+      <div class="header">
+        <div><img src="gambar/logo.png" alt="" width="60px"></div>
+        <h1>Rekayasa Perangkat Lunak</h1>
+      </div>
+
+      <!-- GAMBAR -->
+      <div class="gambar"><img src="gambar/rpl1.jpg" alt=""></div>
+
+      <!-- KEUNGGULAN (ATAS) -->
+      <div class="section">
+        <h2>Keunggulan</h2>
+        <div class="card">
+          <p>
+          Jurusan Rekayasa Perangkat Lunak (RPL) di SMK Pemkab Ponorogo memiliki keunggulan utama berupa kerjasama strategis dengan Jeju National University dari Korea Selatan untuk meningkatkan mutu pendidikan vokasi dan teknologi informasi.  Kerjasama ini memungkinkan siswa RPL mendapatkan tambahan materi pembelajaran langsung dari mahasiswa dan dosen asal Korea, serta wawasan mengenai budaya dan disiplin kerja yang diperlukan untuk berkarir di luar negeri. <br><br>
+          <ul>
+          Keunggulan lainnya meliputi:
+          <li>
+          Kurikulum Terintegrasi: Siswa mempelajari pemrograman terstruktur, berorientasi objek, basis data, pemrograman web, dan perangkat bergerak, yang sejalan dengan kompetensi keahlian unggulan sekolah.</li> 
+          <li>
+          Pengembangan Teaching Factory: Sekolah mengembangkan teaching factory (tefa) yang bermanfaat bagi siswa dalam menerapkan ilmu secara praktis dan melayani kebutuhan masyarakat. </li>
+          <li>
+          Peluang Karir Luas: Lulusan dibekali keterampilan coding, desain, dan algoritma yang memungkinkan mereka bekerja sebagai programmer, web designer, game developer, atau IT consultant di berbagai industri.</li></ul>
+         </p>
+
+        </div>
+      </div>
+
+      <!-- PENJELASAN (BAWAH) -->
+      <div class="section">
+        <h2>Penjelasan Detail</h2>
+        <div class="card">
+          <ol>
+          Di SMK PEMKAB PONOROGO yang dipelajari adalah sebagai berikut: 
+          <li>
+          Dasar-dasar IT
+          Pengenalan komputer & sistem
+          Logika pemrograman</li>
+          <li>
+          Coding / Pemrograman
+          Bahasa yang biasanya dipelajari:
+          HTML, CSS (website)
+          JavaScript
+          PHP / Python / Java</li>
+          <li>
+          Pembuatan Website
+          Website sekolah / bisnis dan bahkan
+          Aplikasi sederhana</li>
+          <li>
+          Database
+          MySQL / pengolahan data</li>
+          <li>
+          Desain & UI
+          Tampilan aplikasi (user interface)
+          Editing grafis dasar</li>
+          <li>
+          Praktik Kerja Lapangan (PKL)
+          Magang di perusahaan IT
+          Kerja proyek nyata</li>
+          </ol>
+
+          <button id="btnKembali" class="btn-kembali">Kembali</button>
+
+        </div>
+      </div>
+    </div>
+
+    <script>
+
+       document.getElementById("btnKembali").onclick = function() {
+    history.back();
+  };
+      const sections = document.querySelectorAll(".section");
+
+      window.addEventListener("scroll", () => {
+        sections.forEach((sec) => {
+          const top = sec.getBoundingClientRect().top;
+          if (top < window.innerHeight - 80) {
+            sec.classList.add("show");
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

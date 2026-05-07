@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>TKR</title>
+    <link rel="stylesheet" href="CSS/stylejurusan.css" />
+    <style>
+    .btn-kembali {
+      background: #3b82f6;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+  </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="header">
+        <div><img src="gambar/logo.png" alt="" width="60px" /></div>
+        <h1>Teknik Kendaraan Ringan</h1>
+      </div>
+
+      <div class="gambar"><img src="gambar/tkr1.jpg" alt="" /></div>
+
+      <div class="section">
+        <h2>Keunggulan</h2>
+        <div class="card">
+          <ol>
+            ⭐ Keunggulan jurusan TKR di SMK Pemkab Ponorogo :
+            <li>
+              Skill langsung siap kerja TKR fokus ke: Praktik bengkel Perbaikan
+              mobil nyata 👉 Lulus bisa langsung kerja sebagai mekanik
+            </li>
+
+            <li>
+              Kebutuhan tenaga kerja tinggi Fakta: Jumlah mobil terus meningkat
+              Bengkel mobil selalu dibutuhkan 👉 Peluang kerja stabil
+            </li>
+
+            <li>
+              Skill lengkap otomotif mobil Tidak hanya mesin: Listrik Kaki-kaki
+              Transmisi 👉 Jadi mekanik serba bisa
+            </li>
+
+            <li>
+              Bisa kerja di banyak tempat Lulusan TKR bisa kerja di: Bengkel
+              umum Bengkel resmi (dealer) Industri otomotif
+            </li>
+
+            <li>
+              Peluang wirausaha besar Setelah punya pengalaman: Bisa buka
+              bengkel mobil Jasa servis panggilan 👉 Banyak alumni SMK sukses di
+              bidang ini
+            </li>
+
+            <li>
+              Belajar teknologi mobil modern Injeksi (EFI) Scanner kendaraan
+              Sistem elektronik 👉 Tidak ketinggalan zaman
+            </li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Penjelasan Detail</h2>
+        <div class="card">
+          <ol>
+            🔧 Penjelasan detail jurusan TKR : TKR adalah jurusan yang dominan
+            praktik, tapi tetap ada teori dasar.
+
+            <li>
+              Perawatan & perbaikan mesin mobil Materi utama: Tune up mobil
+              Servis berkala Overhaul mesin (bongkar total mesin) 👉 Ini inti
+              pekerjaan mekanik mobil
+            </li>
+
+            <li>
+              Sistem kelistrikan otomotif Yang dipelajari: Aki & sistem
+              pengisian Starter Lampu & wiring 👉 Mobil modern sangat bergantung
+              pada sistem listrik
+            </li>
+
+            <li>
+              Sistem bahan bakar & injeksi Materi: Karburator (mobil lama) EFI
+              (Electronic Fuel Injection) Sensor-sensor mesin 👉 Ini teknologi
+              yang dipakai di mobil sekarang
+            </li>
+
+            <li>
+              Sistem pemindah tenaga Meliputi: Kopling Transmisi manual &
+              otomatis Gardan 👉 Penting untuk memahami tenaga dari mesin ke
+              roda
+            </li>
+
+            <li>
+              Sistem kaki-kaki & rem Yang dipelajari: Suspensi Rem cakram &
+              tromol Steering (kemudi) 👉 Ini berhubungan langsung dengan
+              keamanan kendaraan
+            </li>
+
+            <li>
+              Diagnosa kerusakan kendaraan Menggunakan alat scan (scanner mobil)
+              Analisa kerusakan Perbaikan sesuai standar 👉 Skill ini yang
+              membedakan mekanik biasa dan profesional
+            </li>
+
+            <li>
+              Praktik kerja lapangan (PKL) Magang di bengkel mobil / dealer
+              Terjun langsung ke dunia kerja 👉 Ini bagian wajib di SMK
+            </li>
+          </ol>
+
+          <button id="btnKembali" class="btn-kembali">Kembali</button>
+
+        </div>
+      </div>
+    </div>
+
+    <script>
+
+      document.getElementById("btnKembali").onclick = function() {
+    history.back();
+  };
+      const sections = document.querySelectorAll(".section");
+
+      window.addEventListener("scroll", () => {
+        sections.forEach((sec) => {
+          if (sec.getBoundingClientRect().top < window.innerHeight - 80) {
+            sec.classList.add("show");
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

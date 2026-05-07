@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>TBKR</title>
+    <link rel="stylesheet" href="CSS/stylejurusan.css">
+    <style>
+    .btn-kembali {
+      background: #3b82f6;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+  </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="header">
+        <div><img src="gambar/logo.png" alt="" width="60px"></div>
+        <h1>Teknik Bodi Kendaraan Ringan</h1>
+      </div>
+
+      <div class="gambar"><img src="gambar/tbkr1.jpg" alt=""></div>
+
+      <div class="section">
+        <h2>Keunggulan</h2>
+        <div class="card">
+          <ol>
+           Keunggulan jurusan TBKR di SMK Pemkab Ponorogo :
+              <li> Skill spesifik & jarang dimiliki
+              Tidak semua orang bisa:
+              Cat mobil profesional
+              Perbaikan bodi presisi
+              👉 Ini keahlian khusus yang dicari bengkel</li>
+
+              <li>Peluang kerja tetap ada
+              Kenyataan:
+              Banyak kendaraan mengalami lecet / tabrakan
+              Bengkel body repair selalu dibutuhkan
+              👉 Permintaan stabil</li>
+
+              <li>Bisa kerja di bengkel besar
+              Lulusan TBKR bisa kerja di:
+              Bengkel body repair
+              Dealer resmi
+              Karoseri</li>
+
+              <li>Bisa buka usaha sendiri
+              Contoh usaha:
+              Bengkel cat mobil
+              Body repair
+              Custom kendaraan
+              👉 Potensi penghasilan cukup besar</li>
+
+              <li>Ada unsur kreativitas
+              Berbeda dari TKR/TSM:
+              Bisa desain warna
+              Modifikasi tampilan
+              👉 Cocok buat yang suka seni + otomotif</li>
+
+              <li>Fokus praktik
+              Lebih banyak kerja langsung
+              Hasil kerja bisa langsung dilihat
+              👉 Belajar jadi lebih nyata</li>
+              </ol>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Penjelasan Detail</h2>
+        <div class="card">
+          <ol>
+           🔧 Penjelasan detail jurusan TBKR :
+          <li>Perbaikan bodi kendaraan
+          Siswa belajar:
+          Memperbaiki mobil penyok / bekas tabrakan
+          Meluruskan panel bodi
+          Mengganti bagian yang rusak
+          👉 Ini skill utama di bengkel body repair</li>
+
+          <li>Teknik pengecatan (painting)
+          Materi:
+          Dasar pengecatan mobil
+          Mixing warna (campur cat)
+          Finishing (clear coat, polishing)
+          👉 Hasil akhir harus halus dan sesuai warna asli</li>
+
+          <li>Las (welding)
+          Yang dipelajari:
+          Las listrik
+          Las karbit / gas
+          Penyambungan rangka
+          👉 Digunakan untuk memperbaiki struktur mobil</li>
+
+          <li>Perbaikan rangka (frame)
+          Meluruskan sasis mobil
+          Perbaikan struktur akibat kecelakaan
+          👉 Ini butuh ketelitian tinggi karena menyangkut keselamatan</li>
+
+          <li>Modifikasi & custom kendaraan
+          Body kit
+          Cat custom
+          Desain tampilan kendaraan
+          👉 Ini sisi kreatif dari TBKR</li>
+
+          <li>Penggunaan alat khusus
+          Spray gun (alat cat)
+          Kompresor
+          Alat press & body repair
+          👉 Siswa terbiasa dengan alat industri</li>
+
+          <li>Praktik kerja lapangan (PKL)
+          Magang di bengkel body repair / cat mobil
+          Menghadapi proyek nyata
+          👉 Ini bagian wajib di SMK</li>
+          </ol>
+
+          <button id="btnKembali" class="btn-kembali">Kembali</button>
+
+        </div>
+      </div>
+    </div>
+
+    <script>
+
+      document.getElementById("btnKembali").onclick = function() {
+    history.back();
+  };
+      const sections = document.querySelectorAll(".section");
+
+      window.addEventListener("scroll", () => {
+        sections.forEach((sec) => {
+          if (sec.getBoundingClientRect().top < window.innerHeight - 80) {
+            sec.classList.add("show");
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>TSM</title>
+    <link rel="stylesheet" href="CSS/stylejurusan.css" />
+    <style>
+    .btn-kembali {
+      background: #3b82f6;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+  </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <div><img src="gambar/logo.png" alt="" width="60px" /></div>
+        <h1>Teknik Sepeda Motor</h1>
+      </div>
+
+      <div class="gambar"><img src="gambar/tsm1.jpg" alt="" /></div>
+
+      <div class="section">
+        <h2>Keunggulan</h2>
+        <div class="card">
+          <ol>
+            Keunggulan jurusan TSM di SMK Pemkab Ponorogo :
+            <li>
+              Berbasis industri (kerja sama Yamaha) SMK Pemkab Ponorogo
+              merupakan: 👉 sekolah binaan PT Yamaha Indonesia Motor
+              Manufacturing Artinya: Materi mengikuti standar industri Lebih
+              update teknologi motor Peluang kerja lebih terbuka
+            </li>
+
+            <li>
+              Fokus praktik (skill nyata) TSM itu: Lebih banyak praktik daripada
+              teori Langsung pegang mesin & alat 👉 Jadi lulusannya sudah siap
+              kerja
+            </li>
+
+            <li>
+              Keterampilan lengkap (mesin + listrik + bisnis) Tidak hanya jadi
+              mekanik biasa: Bisa servis Bisa diagnosa Bisa buka usaha 👉 Skill
+              lebih luas dibanding sekadar “bongkar mesin”
+            </li>
+
+            <li>
+              Peluang kerja tinggi Lulusan TSM bisa: Kerja di bengkel resmi /
+              umum Teknisi dealer motor Industri otomotif 👉 Karena kebutuhan
+              mekanik selalu ada
+            </li>
+
+            <li>
+              Bisa langsung wirausaha Contoh usaha: Bengkel motor Modifikasi
+              motor Jual sparepart 👉 Banyak lulusan SMK TSM sukses buka bengkel
+              sendiri
+            </li>
+
+            <li>
+              Fasilitas praktik khusus Umumnya TSM punya: Bengkel sekolah Alat
+              servis standar Motor praktik 👉 Ini mendukung skill nyata siswa
+            </li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Penjelasan Detail</h2>
+        <div class="card">
+          <ol>
+            🔧 Penjelasan detail jurusan TSM :<br />
+            <li>
+              Perawatan & perbaikan mesin motor Siswa belajar: Servis motor
+              (manual & matic) Overhaul mesin (bongkar mesin) Sistem bahan bakar
+              👉 Ini adalah skill inti mekanik
+            </li>
+
+            <li>
+              Sistem kelistrikan & injeksi Materi meliputi: Sistem pengapian
+              Starter & pengisian Teknologi injeksi (FI) 👉 Ini penting karena
+              motor modern sudah berbasis elektronik
+            </li>
+
+            <li>
+              Sistem rangka & transmisi Yang dipelajari: Rem & suspensi Kopling
+              & transmisi Rantai & roda 👉 Jadi siswa paham semua bagian motor,
+              bukan cuma mesin
+            </li>
+
+            <li>
+              Diagnosa kerusakan Menggunakan alat bengkel Analisis masalah motor
+              Perbaikan sesuai standar industri 👉 Ini skill penting di dunia
+              kerja
+            </li>
+
+            <li>
+              Manajemen bengkel & bisnis Tidak cuma teknis, siswa juga belajar:
+              Cara membuka bengkel Pelayanan pelanggan Manajemen usaha 👉
+              Makanya disebut “Teknik dan Bisnis”
+            </li>
+
+            <li>
+              Praktik langsung & PKL Praktik di bengkel sekolah Magang di
+              bengkel / industri 👉 Pembelajaran berbasis praktik adalah ciri
+              utama SMK
+            </li>
+          </ol>
+
+          <button id="btnKembali" class="btn-kembali">Kembali</button>
+
+        </div>
+      </div>
+    </div>
+
+    <script>
+
+      document.getElementById("btnKembali").onclick = function() {
+    history.back();
+  };
+      const sections = document.querySelectorAll(".section");
+
+      window.addEventListener("scroll", () => {
+        sections.forEach((sec) => {
+          if (sec.getBoundingClientRect().top < window.innerHeight - 80) {
+            sec.classList.add("show");
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

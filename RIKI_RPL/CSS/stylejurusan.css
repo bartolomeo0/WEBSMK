@@ -1,0 +1,109 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #1e3a8a, #38bdf8);
+  color: white;
+}
+
+/* background pattern animasi */
+body::before {
+  content: "";
+  position: fixed;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.08) 10%,
+    transparent 10%
+  );
+  background-size: 60px 60px;
+  animation: move 25s linear infinite;
+  z-index: 0;
+}
+
+@keyframes move {
+  from {
+    transform: translate(0, 0);
+  }
+  to {
+    transform: translate(-120px, -120px);
+  }
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* HEADER: LOGO + JUDUL */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+/* logo kiri */
+.logo {
+  width: 35px;
+  height: 35px;
+  border: 2px dashed white;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+/* judul */
+h1 {
+  font-size: 28px;
+  margin: 0;
+}
+
+/* gambar */
+.gambar {
+  width: 520px;
+  height: 310px;
+  border-radius: 15px;
+  overflow: hidden;
+  border: 2px dashed white;
+  margin: 20px 0;
+}
+
+/* section animasi */
+.section {
+  margin-top: 25px;
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.6s ease;
+}
+
+.section.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 20px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+h2 {
+  margin-bottom: 10px;
+}
+
+li {
+  margin: 8px 0;
+}
